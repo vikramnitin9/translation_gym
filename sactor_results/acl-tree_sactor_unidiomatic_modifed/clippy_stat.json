@@ -1,0 +1,8 @@
+{
+    "total_warnings": 1,
+    "total_errors": 0,
+    "warnings": {
+        "clippy::comparison_chain": 1
+    },
+    "errors": {}
+}

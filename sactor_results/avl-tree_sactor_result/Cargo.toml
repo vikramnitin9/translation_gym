@@ -1,0 +1,11 @@
+[package]
+name = "avl_tree_sactor_result"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "avl_tree_sactor_result"
+path = "src/lib.rs"
+
+[dependencies]
+libc = "0.2"

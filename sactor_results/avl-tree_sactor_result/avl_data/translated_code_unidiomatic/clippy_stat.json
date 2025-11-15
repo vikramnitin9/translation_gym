@@ -1,0 +1,10 @@
+{
+    "total_warnings": 7,
+    "total_errors": 0,
+    "warnings": {
+        "clippy::missing_safety_doc": 5,
+        "clippy::comparison_chain": 1,
+        "clippy::manual_c_str_literals": 1
+    },
+    "errors": {}
+}

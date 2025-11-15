@@ -1,0 +1,27 @@
+{
+    "total_queries": 5,
+    "total_costed_input_tokens": 1215,
+    "total_costed_output_tokens": 547,
+    "total_costed_time": 12.02487587928772,
+    "costed_input_tokens": [
+        237,
+        295,
+        223,
+        228,
+        232
+    ],
+    "costed_output_tokens": [
+        84,
+        187,
+        76,
+        125,
+        75
+    ],
+    "costed_time": [
+        2.8462021350860596,
+        2.634699821472168,
+        1.5211646556854248,
+        2.9686121940612793,
+        2.054197072982788
+    ]
+}
