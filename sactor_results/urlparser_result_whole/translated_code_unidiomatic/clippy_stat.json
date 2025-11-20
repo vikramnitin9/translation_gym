@@ -1,0 +1,15 @@
+{
+    "total_warnings": 44,
+    "total_errors": 6,
+    "warnings": {
+        "private_interfaces": 1,
+        "dead_code": 2,
+        "clippy::missing_safety_doc": 22,
+        "clippy::manual_c_str_literals": 18,
+        "non_upper_case_globals": 1
+    },
+    "errors": {
+        "clippy::not_unsafe_ptr_arg_deref": 3,
+        "clippy::never_loop": 3
+    }
+}

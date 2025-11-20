@@ -1,0 +1,11 @@
+{
+    "total_warnings": 32,
+    "total_errors": 0,
+    "warnings": {
+        "private_interfaces": 1,
+        "dead_code": 2,
+        "clippy::missing_safety_doc": 20,
+        "clippy::manual_c_str_literals": 9
+    },
+    "errors": {}
+}

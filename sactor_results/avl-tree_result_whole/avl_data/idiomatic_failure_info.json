@@ -1,0 +1,26 @@
+{
+    "mydata": {
+        "type": "struct",
+        "errors": []
+    },
+    "makedata": {
+        "type": "function",
+        "errors": []
+    },
+    "compare_func": {
+        "type": "function",
+        "errors": []
+    },
+    "destroy_func": {
+        "type": "function",
+        "errors": []
+    },
+    "print_func": {
+        "type": "function",
+        "errors": []
+    },
+    "print_char_func": {
+        "type": "function",
+        "errors": []
+    }
+}
